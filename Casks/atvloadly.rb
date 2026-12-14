@@ -2,10 +2,10 @@
 # frozen_string_literal: true
 
 cask "atvloadly" do
-  version "0.8.9"
-  sha256 "c09b3de34a1ea0f5fff57b5080bb4ad016dc58a0ce5d80234621cf767ee7b878"
+  version "0.9.0"
+  sha256 "6a5ce1f793e44d5deeb37f41d2d35afde9138a9a0ca179c50722780cf88dbd5d"
 
-  url "https://github.com/bitxeno/atvloadly/releases/download/v0.8.9/atvloadly-0.8.9.dmg"
+  url "https://github.com/bitxeno/atvloadly/releases/download/v0.9.0/atvloadly-0.9.0.dmg"
   name "atvloadly"
   desc "Sideload apps onto Apple TV devices"
   homepage "https://github.com/bitxeno/atvloadly"
