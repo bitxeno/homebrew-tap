@@ -3,7 +3,7 @@
 
 cask "atvloadly" do
   version "0.9.0"
-  sha256 "6a5ce1f793e44d5deeb37f41d2d35afde9138a9a0ca179c50722780cf88dbd5d"
+  sha256 "a22f9354e04d908e647c7973c957c4155830e720c1e54acbceac88bf9f2240ee"
 
   url "https://github.com/bitxeno/atvloadly/releases/download/v0.9.0/atvloadly-0.9.0.dmg"
   name "atvloadly"
