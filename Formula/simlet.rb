@@ -5,30 +5,30 @@ class Simlet < Formula
   desc "Agentless iOS/tvOS simulator automation CLI (HID + accessibility)"
   homepage "https://github.com/bitxeno/simlet-cli"
 
-  version "0.3.2"
+  version "0.4.0"
 
   if Hardware::CPU.arm?
     if ENV["HOMEBREW_GITHUB_API_TOKEN"].to_s.empty?
-      url "https://github.com/bitxeno/simlet-cli/releases/download/v0.3.2/simlet-0.3.2-darwin-arm64.tar.gz"
+      url "https://github.com/bitxeno/simlet-cli/releases/download/v0.4.0/simlet-0.4.0-darwin-arm64.tar.gz"
     else
-      url "https://api.github.com/repos/bitxeno/simlet-cli/releases/assets/695422115",
+      url "https://api.github.com/repos/bitxeno/simlet-cli/releases/assets/959026910",
           headers: [
             "Accept: application/octet-stream",
             "Authorization: Bearer #{ENV["HOMEBREW_GITHUB_API_TOKEN"]}",
           ]
     end
-    sha256 "327cfa8590336772446b532dd9b9910bf23b551b70960a731976918a5116d1ba"
+    sha256 "58c8c8d254b9832ac3d24d86b04186d877b260e16a90b8fa4c986dc6092fd4f4"
   else
     if ENV["HOMEBREW_GITHUB_API_TOKEN"].to_s.empty?
-      url "https://github.com/bitxeno/simlet-cli/releases/download/v0.3.2/simlet-0.3.2-darwin-amd64.tar.gz"
+      url "https://github.com/bitxeno/simlet-cli/releases/download/v0.4.0/simlet-0.4.0-darwin-amd64.tar.gz"
     else
-      url "https://api.github.com/repos/bitxeno/simlet-cli/releases/assets/695422114",
+      url "https://api.github.com/repos/bitxeno/simlet-cli/releases/assets/959027275",
           headers: [
             "Accept: application/octet-stream",
             "Authorization: Bearer #{ENV["HOMEBREW_GITHUB_API_TOKEN"]}",
           ]
     end
-    sha256 "c487f576f8f3912d88c66d7ce0d685a1b88be619e8041dacf6fa774eaa0667ee"
+    sha256 "fecd9370ed193abaaeb80e0c50e80bfc8adb3f504448e6bd929d0798e82661ce"
   end
 
   # macOS-only: simlet dlopens Xcode's private SimulatorKit and
